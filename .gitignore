@@ -1,0 +1,21 @@
+# Xcode & build outputs
+*.xcodeproj
+*.xcworkspace
+build/
+build-test/
+build-release/
+DerivedData/
+Payload/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS / IDE
+.DS_Store
+xcuserdata/
+*.xcuserstate
+
+# Impeccable local overrides
+.impeccable/config.local.json
+.impeccable/mocks/
+.impeccable/review/

@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-26T14:55:00Z",
+  "title": "Design System: Pluckabuck",
+  "extensions": {
+    "colorMeta": {
+      "cyber-cyan": {
+        "role": "primary",
+        "displayName": "Electric Cyber Cyan",
+        "canonical": "oklch(87.0% 0.148 202.9)",
+        "tonalRamp": [
+          "oklch(18.0% 0.045 202.9)",
+          "oklch(28.0% 0.072 202.9)",
+          "oklch(42.0% 0.102 202.9)",
+          "oklch(58.0% 0.128 202.9)",
+          "oklch(74.0% 0.142 202.9)",
+          "oklch(87.0% 0.148 202.9)",
+          "oklch(92.0% 0.095 202.9)",
+          "oklch(96.0% 0.040 202.9)"
+        ]
+      },
+      "neon-emerald": {
+        "role": "secondary",
+        "displayName": "Hyper-Neon Emerald",
+        "canonical": "oklch(88.0% 0.210 156.9)",
+        "tonalRamp": [
+          "oklch(18.0% 0.055 156.9)",
+          "oklch(30.0% 0.095 156.9)",
+          "oklch(44.0% 0.138 156.9)",
+          "oklch(60.0% 0.175 156.9)",
+          "oklch(75.0% 0.200 156.9)",
+          "oklch(88.0% 0.210 156.9)",
+          "oklch(93.0% 0.120 156.9)",
+          "oklch(97.0% 0.048 156.9)"
+        ]
+      },
+      "cyber-magenta": {
+        "role": "tertiary",
+        "displayName": "Hot Cyber Magenta",
+        "canonical": "oklch(65.9% 0.246 2.4)",
+        "tonalRamp": [
+          "oklch(18.0% 0.070 2.4)",
+          "oklch(28.0% 0.115 2.4)",
+          "oklch(42.0% 0.175 2.4)",
+          "oklch(55.0% 0.220 2.4)",
+          "oklch(65.9% 0.246 2.4)",
+          "oklch(76.0% 0.185 2.4)",
+          "oklch(86.0% 0.105 2.4)",
+          "oklch(95.0% 0.040 2.4)"
+        ]
+      },
+      "electric-violet": {
+        "role": "tertiary",
+        "displayName": "Electric Violet",
+        "canonical": "oklch(61.1% 0.229 291.0)",
+        "tonalRamp": [
+          "oklch(18.0% 0.068 291.0)",
+          "oklch(28.0% 0.112 291.0)",
+          "oklch(40.0% 0.165 291.0)",
+          "oklch(52.0% 0.208 291.0)",
+          "oklch(61.1% 0.229 291.0)",
+          "oklch(74.0% 0.170 291.0)",
+          "oklch(85.0% 0.095 291.0)",
+          "oklch(95.0% 0.036 291.0)"
+        ]
+      },
+      "void-black": {
+        "role": "neutral",
+        "displayName": "OLED Void Black",
+        "canonical": "oklch(0.0% 0.000 0.0)",
+        "tonalRamp": [
+          "oklch(0.0% 0.000 0.0)",
+          "oklch(14.0% 0.000 0.0)",
+          "oklch(26.0% 0.000 0.0)",
+          "oklch(40.0% 0.000 0.0)",
+          "oklch(55.0% 0.000 0.0)",
+          "oklch(70.0% 0.000 0.0)",
+          "oklch(84.0% 0.000 0.0)",
+          "oklch(95.0% 0.000 0.0)"
+        ]
+      },
+      "obsidian-surface": {
+        "role": "neutral",
+        "displayName": "Obsidian Surface",
+        "canonical": "oklch(15.0% 0.011 267.7)",
+        "tonalRamp": [
+          "oklch(10.0% 0.008 267.7)",
+          "oklch(15.0% 0.011 267.7)",
+          "oklch(24.0% 0.014 267.7)",
+          "oklch(38.0% 0.014 267.7)",
+          "oklch(52.0% 0.012 267.7)",
+          "oklch(68.0% 0.010 267.7)",
+          "oklch(82.0% 0.008 267.7)",
+          "oklch(94.0% 0.005 267.7)"
+        ]
+      },
+      "obsidian-elevated": {
+        "role": "neutral",
+        "displayName": "Obsidian Elevated",
+        "canonical": "oklch(18.8% 0.021 267.5)",
+        "tonalRamp": [
+          "oklch(12.0% 0.014 267.5)",
+          "oklch(18.8% 0.021 267.5)",
+          "oklch(28.0% 0.024 267.5)",
+          "oklch(42.0% 0.022 267.5)",
+          "oklch(56.0% 0.018 267.5)",
+          "oklch(70.0% 0.014 267.5)",
+          "oklch(84.0% 0.010 267.5)",
+          "oklch(95.0% 0.006 267.5)"
+        ]
+      },
+      "white-core": {
+        "role": "neutral",
+        "displayName": "White-Hot Core",
+        "canonical": "oklch(100.0% 0.000 0.0)",
+        "tonalRamp": [
+          "oklch(16.0% 0.000 0.0)",
+          "oklch(28.0% 0.000 0.0)",
+          "oklch(42.0% 0.000 0.0)",
+          "oklch(56.0% 0.000 0.0)",
+          "oklch(70.0% 0.000 0.0)",
+          "oklch(84.0% 0.000 0.0)",
+          "oklch(94.0% 0.000 0.0)",
+          "oklch(100.0% 0.000 0.0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display-note": {
+        "displayName": "Display Note (SF Pro Rounded)",
+        "purpose": "Arm's-length primary pitch letter in VernierMeterCanvas (62pt standard / 50pt compact when vernier height < 210pt), paired with 0.38x rounded accidental and 0.34x monospaced octave."
+      },
+      "peg-note": {
+        "displayName": "Peg Note (SF Pro Rounded)",
+        "purpose": "Note letter inside 48x48pt octagonal headstock peg nodes (14.5pt Bold), paired with 10pt accidental and 10.5pt monospaced octave."
+      },
+      "telemetry": {
+        "displayName": "Live Telemetry (SF Mono tnum)",
+        "purpose": "Zero-jitter monospaced Hz // cents live readout beneath the display note (13.5pt standard / 12pt compact, +1.1pt tracking)."
+      },
+      "hud-label": {
+        "displayName": "HUD Chrome & Cues (SF Mono)",
+        "purpose": "Uppercase tactical badges (CAPO +N, AUTO/LOCK), directional cues (TUNE UP / LOCKED / TUNE DOWN), and sheet grouped section headers."
+      },
+      "sheet-body": {
+        "displayName": "Sheet Body (SF Pro Dynamic Type)",
+        "purpose": "Accessible iOS Dynamic Type .body labels, preset titles, toggles, and Custom Tuning Name input inside native bottom sheets."
+      },
+      "sheet-caption": {
+        "displayName": "Sheet Monospaced Controls (SF Mono Dynamic Type)",
+        "purpose": "Dynamic Type monospaced chips, CTAs, preset string summaries, A4 quick buttons, and Tuning Selector pill."
+      }
+    },
+    "shadows": [
+      {
+        "name": "neon-stroke-outer-aura",
+        "value": "plusLighter pass 1: 9.5–14.5pt stroke at 0.12 * aura * surge (cap 0.28); zero Gaussian blur",
+        "purpose": "Broad outer emissive halo for wireframe headstock, nut bar, laser strings, vernier needle, and lock halos."
+      },
+      {
+        "name": "neon-stroke-mid-halo",
+        "value": "plusLighter pass 2: 3.6–5.5pt stroke at 0.38 * aura * surge (cap 0.68); zero Gaussian blur",
+        "purpose": "Mid-band luminous glow concentrating pitch hue around active filaments."
+      },
+      {
+        "name": "neon-stroke-filament-core",
+        "value": "plusLighter pass 3: 1.05–2.0pt #FFFFFF core at 0.92–0.98 opacity",
+        "purpose": "Razor-sharp white-hot plasma center line on active strings, needle, nut bar, and locked reticle."
+      },
+      {
+        "name": "neon-dot-post-pin",
+        "value": "plusLighter 3 concentric circles: 3.4x (0.13), 1.9x (0.38), 1.0x #FFFFFF (0.92) at radius 2.8pt",
+        "purpose": "Illuminated inner tuning-post pin when its string is actively vibrating."
+      },
+      {
+        "name": "oscilloscope-trail-stroke",
+        "value": "plusLighter 3 passes: 6.5pt (0.24*fade*aura), 2.6pt (0.58*fade*aura), 1.15pt #FFFFFF (0.82*fade)",
+        "purpose": "1.5-second fading pitch-stability ribbon inside the vernier trail well."
+      },
+      {
+        "name": "glow-intensity-presets",
+        "value": "Full: auraMultiplier 1.0 | Subtle: auraMultiplier 0.52",
+        "purpose": "User-configurable emissive intensity scaling across all additive neon passes."
+      },
+      {
+        "name": "sheet-tonal-layering",
+        "value": "none (flat #090B10 canvas -> #0F131D elevated rows + 0.75pt #00F0FF@0.18 hairline dividers)",
+        "purpose": "Zero-shadow tonal depth inside native iOS cyber-obsidian bottom sheets."
+      }
+    ],
+    "motion": [
+      {
+        "name": "needle-damping",
+        "value": "1 - exp(-dt * 15.0) exponential smoothing",
+        "purpose": "Critically damped vernier laser needle convergence toward live targetCents (or 0.0 on silence)."
+      },
+      {
+        "name": "rms-envelope",
+        "value": "attack 1 - exp(-dt * 24.0) / release 1 - exp(-dt * 8.5)",
+        "purpose": "Fast pluck transient attack with smooth acoustic sustain decay driving string oscillation amplitude."
+      },
+      {
+        "name": "string-wave-envelope",
+        "value": "attack rate 22.0 / decay rate 4.2 (clamp < 0.003 to 0.0); 24 segments; maxDisplacement 9.5pt * amp",
+        "purpose": "Per-string physically damped standing-wave transverse oscillation (fundamental + 0.24 2nd harmonic) at angular speeds [26, 31, 36, 42, 48, 54] rad/s."
+      },
+      {
+        "name": "oscilloscope-trail-window",
+        "value": "1.5s rolling window (96-slot pre-allocated ring buffer), fade pow(1 - normAge, 1.55), gap break >= 0.22s",
+        "purpose": "Real-time pitch-stability ribbon showing settling stability over the last 1.5 seconds."
+      },
+      {
+        "name": "autonomous-hysteresis",
+        "value": "100ms hold duration (immediate switch when margin advantage > 40 cents)",
+        "purpose": "Eliminates midway string flicker during autonomous multi-string detection."
+      },
+      {
+        "name": "session-lock-hold",
+        "value": "|cents| <= 2.0 held continuously for 250ms (release > 3.5c); UIImpactFeedbackGenerator(.light) 0.9",
+        "purpose": "Snaps permanent session-tuned emerald double-ring halo onto peg with haptic tick and optional chime."
+      },
+      {
+        "name": "idle-gpu-sleep",
+        "value": "450ms silence transition; 260ms sleep monitor pauses TimelineView (isAnimating = false) at maxAmp <= 0.004, trail > 1.65s, |smoothedCents| <= 0.2",
+        "purpose": "Guarantees 0% idle GPU draw when acoustic energy settles and immediate AVAudioEngine stop on scene backgrounding."
+      },
+      {
+        "name": "peg-press-feedback",
+        "value": "scale(0.93) ease-out 120ms; 350ms long-press or double-tap triggers 1.65s reference pluck (0.88 amp)",
+        "purpose": "Crisp tactile confirmation on 48x48pt octagonal headstock tuning pegs."
+      },
+      {
+        "name": "reduce-motion-fallback",
+        "value": "@Environment(\\.accessibilityReduceMotion): hides oscilloscope trail, replaces standing waves with straight laser filaments",
+        "purpose": "Honors iOS Reduce Motion while preserving luminous pitch color, surge, and lock halos."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "vernier-compact-height",
+        "value": "210pt (vernier band height < 210pt switches display note 62pt -> 50pt and telemetry 13.5pt -> 12pt)"
+      },
+      {
+        "name": "iphone-se-portrait",
+        "value": "375x667pt (0pt bottomSafeInset, compact vernier, >=48pt 6-in-line peg spacing, 2.8pt compact lock halo)"
+      },
+      {
+        "name": "iphone-standard-portrait",
+        "value": "393x852pt (~34pt bottomSafeInset, standard 62pt display note, full-bleed lower neck)"
+      },
+      {
+        "name": "iphone-promax-portrait",
+        "value": "440x956pt (~34pt bottomSafeInset, clamped 64pt header, nutHalfWidth capped 64pt, headstockHalfWidth capped 96pt)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Tuning Selector Pill",
+      "kind": "nav",
+      "refersTo": "hud-tuning-pill",
+      "description": "45-degree chamfered tactical header button displaying the active tuning and opening TuningPickerSheet.",
+      "html": "<button class=\"ds-tuning-pill\" type=\"button\"><span class=\"ds-tuning-dot\"></span><span class=\"ds-tuning-text\">STANDARD</span><svg class=\"ds-chevron\" width=\"10\" height=\"10\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\"><path d=\"M2.25 4.25L6 8L9.75 4.25\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>",
+      "css": ".ds-tuning-pill { display: inline-flex; align-items: center; gap: 7px; min-height: 36px; padding: 0 11px; background: rgba(9, 11, 16, 0.9); color: #FFFFFF; font-family: 'SF Mono', ui-monospace, Menlo, monospace; font-size: 12px; font-weight: 700; letter-spacing: 0.9px; border: 1.1px solid rgba(0, 240, 255, 0.65); clip-path: polygon(7px 0, calc(100% - 7px) 0, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0 calc(100% - 7px), 0 7px); cursor: pointer; transition: border-color 140ms ease, background 140ms ease; } .ds-tuning-dot { width: 5.5px; height: 5.5px; border-radius: 50%; background: #00F0FF; } .ds-chevron { color: #00F0FF; } .ds-tuning-pill:hover { border-color: #00F0FF; background: rgba(0, 240, 255, 0.12); } .ds-tuning-pill:focus-visible { outline: 2px solid #00F0FF; outline-offset: 2px; } .ds-tuning-pill:active { transform: scale(0.97); }"
+    },
+    {
+      "name": "AUTO / LOCK Mode Chip",
+      "kind": "chip",
+      "refersTo": "hud-mode-chip-auto",
+      "description": "Compact chamfered toggle switching between autonomous hysteresis detection (cyan) and manual string lock (magenta).",
+      "html": "<div class=\"ds-chip-row\"><button class=\"ds-mode-chip ds-mode-auto\" type=\"button\"><svg width=\"11\" height=\"11\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><circle cx=\"8\" cy=\"8\" r=\"2\" fill=\"currentColor\"/><path d=\"M4.8 4.8a4.5 4.5 0 0 0 0 6.4M11.2 4.8a4.5 4.5 0 0 1 0 6.4\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg><span>AUTO</span></button><button class=\"ds-mode-chip ds-mode-lock\" type=\"button\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><rect x=\"3\" y=\"7\" width=\"10\" height=\"7\" rx=\"1.5\" fill=\"currentColor\"/><path d=\"M5.5 7V5a2.5 2.5 0 0 1 5 0v2\" stroke=\"currentColor\" stroke-width=\"1.6\"/></svg><span>LOCK</span></button></div>",
+      "css": ".ds-chip-row { display: inline-flex; gap: 8px; } .ds-mode-chip { display: inline-flex; align-items: center; gap: 4px; min-height: 34px; padding: 0 9px; font-family: 'SF Mono', ui-monospace, Menlo, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.8px; clip-path: polygon(5px 0, calc(100% - 5px) 0, 100% 5px, 100% calc(100% - 5px), calc(100% - 5px) 100%, 5px 100%, 0 calc(100% - 5px), 0 5px); cursor: pointer; transition: background 140ms ease, transform 120ms ease; } .ds-mode-auto { background: rgba(0, 240, 255, 0.10); color: #00F0FF; border: 1px solid rgba(0, 240, 255, 0.55); } .ds-mode-auto:hover { background: rgba(0, 240, 255, 0.22); } .ds-mode-lock { background: rgba(255, 42, 133, 0.10); color: #FF2A85; border: 1px solid rgba(255, 42, 133, 0.55); } .ds-mode-lock:hover { background: rgba(255, 42, 133, 0.22); } .ds-mode-chip:focus-visible { outline: 2px solid #FFFFFF; outline-offset: 2px; } .ds-mode-chip:active { transform: scale(0.95); }"
+    },
+    {
+      "name": "CAPO +N Tactical Badge",
+      "kind": "chip",
+      "refersTo": "hud-capo-badge",
+      "description": "Conditional emerald HUD badge shown in the header only when Capo > 0, jumping directly to Calibration settings.",
+      "html": "<button class=\"ds-capo-badge\" type=\"button\">CAPO +2</button>",
+      "css": ".ds-capo-badge { display: inline-flex; align-items: center; min-height: 34px; padding: 0 8px; background: rgba(0, 255, 157, 0.10); color: #00FF9D; border: 1px solid rgba(0, 255, 157, 0.55); font-family: 'SF Mono', ui-monospace, Menlo, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.6px; font-variant-numeric: tabular-nums; clip-path: polygon(5px 0, calc(100% - 5px) 0, 100% 5px, 100% calc(100% - 5px), calc(100% - 5px) 100%, 5px 100%, 0 calc(100% - 5px), 0 5px); cursor: pointer; transition: background 140ms ease; } .ds-capo-badge:hover { background: rgba(0, 255, 157, 0.22); } .ds-capo-badge:focus-visible { outline: 2px solid #00FF9D; outline-offset: 2px; } .ds-capo-badge:active { transform: scale(0.96); }"
+    },
+    {
+      "name": "Holographic Octagonal Tuning Peg Node",
+      "kind": "custom",
+      "refersTo": "peg-node-idle",
+      "description": "48x48pt octagonal string peg flanking the wireframe headstock; tap to lock string, long-press or double-tap for Karplus-Strong reference pluck.",
+      "html": "<div class=\"ds-peg-group\"><button class=\"ds-peg ds-peg-idle\" type=\"button\"><span class=\"ds-peg-note\">E<span class=\"ds-peg-oct\">2</span></span></button><button class=\"ds-peg ds-peg-active\" type=\"button\"><span class=\"ds-peg-note\">A<span class=\"ds-peg-oct\">2</span></span></button><button class=\"ds-peg ds-peg-tuned\" type=\"button\"><span class=\"ds-peg-note\">D<span class=\"ds-peg-oct\">3</span></span></button></div>",
+      "css": ".ds-peg-group { display: inline-flex; gap: 16px; padding: 12px; background: #000000; } .ds-peg { position: relative; width: 48px; height: 48px; display: inline-flex; align-items: center; justify-content: center; background: rgba(9, 11, 16, 0.92); color: rgba(255, 255, 255, 0.88); border: 1.1px solid rgba(0, 240, 255, 0.55); clip-path: polygon(28% 0, 72% 0, 100% 28%, 100% 72%, 72% 100%, 28% 100%, 0 72%, 0 28%); cursor: pointer; transition: transform 120ms ease-out, border-color 140ms ease, background 140ms ease; } .ds-peg-note { font-family: 'SF Pro Rounded', -apple-system, sans-serif; font-size: 14.5px; font-weight: 700; line-height: 1; } .ds-peg-oct { font-family: 'SF Mono', ui-monospace, monospace; font-size: 10.5px; font-weight: 600; font-variant-numeric: tabular-nums; opacity: 0.78; margin-left: 1px; } .ds-peg-active { background: rgba(255, 42, 133, 0.14); color: #FFFFFF; border: 1.8px solid #FF2A85; } .ds-peg-tuned { color: #00FF9D; border: 1.5px solid rgba(0, 255, 157, 0.92); outline: 1.5px solid rgba(0, 255, 157, 0.55); outline-offset: 4px; } .ds-peg:hover { border-color: #00F0FF; } .ds-peg:focus-visible { outline: 2px solid #FFFFFF; outline-offset: 3px; } .ds-peg:active { transform: scale(0.93); }"
+    },
+    {
+      "name": "Vernier Pitch Horizon Readout",
+      "kind": "custom",
+      "description": "Bracketed OLED pitch horizon with oversized SF Pro Rounded note display, zero-jitter monospaced Hz // cents strip, directional HUD cue, and emerald zero-reticle.",
+      "html": "<div class=\"ds-vernier\"><div class=\"ds-vernier-note\">E<span class=\"ds-vernier-meta\"><span class=\"ds-vernier-acc\"></span><span class=\"ds-vernier-oct\">2</span></span></div><div class=\"ds-vernier-telem\"><span>082.4 HZ</span><span class=\"ds-vernier-sep\">//</span><span class=\"ds-vernier-cents\"> 00c</span></div><div class=\"ds-vernier-cue\"><svg width=\"8\" height=\"8\" viewBox=\"0 0 10 10\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M5 0L10 5L5 10L0 5Z\"/></svg><span>LOCKED</span></div><div class=\"ds-vernier-rail\"><span class=\"ds-vernier-diamond\"></span></div></div>",
+      "css": ".ds-vernier { width: 290px; padding: 14px 16px 16px; background: #000000; border-left: 1.2px solid rgba(0, 255, 157, 0.58); border-right: 1.2px solid rgba(0, 255, 157, 0.58); display: flex; flex-direction: column; align-items: center; gap: 6px; } .ds-vernier-note { display: inline-flex; align-items: center; gap: 2px; font-family: 'SF Pro Rounded', -apple-system, sans-serif; font-size: 62px; font-weight: 700; line-height: 1; color: #FFFFFF; } .ds-vernier-meta { display: inline-flex; flex-direction: column; align-items: flex-start; height: 52px; justify-content: flex-end; } .ds-vernier-oct { font-family: 'SF Mono', ui-monospace, monospace; font-size: 21px; font-weight: 600; color: rgba(0, 255, 157, 0.88); font-variant-numeric: tabular-nums; } .ds-vernier-telem { display: inline-flex; gap: 10px; font-family: 'SF Mono', ui-monospace, monospace; font-size: 13.5px; font-weight: 600; letter-spacing: 1.1px; font-variant-numeric: tabular-nums; color: rgba(0, 240, 255, 0.90); } .ds-vernier-sep { color: rgba(0, 240, 255, 0.38); } .ds-vernier-cents { color: #00FF9D; } .ds-vernier-cue { display: inline-flex; align-items: center; gap: 6px; font-family: 'SF Mono', ui-monospace, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.8px; color: #00FF9D; } .ds-vernier-rail { position: relative; width: 100%; height: 1px; margin-top: 10px; background: rgba(0, 240, 255, 0.28); } .ds-vernier-diamond { position: absolute; left: 50%; top: 50%; width: 11px; height: 11px; transform: translate(-50%, -50%) rotate(45deg); border: 1.5px solid #00FF9D; background: #000000; }"
+    },
+    {
+      "name": "Sheet Primary Chamfered CTA",
+      "kind": "button",
+      "refersTo": "sheet-cta-primary",
+      "description": "Full-width 46pt chamfered action button in cyber-cyan (Save Custom / Recovery) or neon-emerald (Apply Generated Voicing) with OLED black ink.",
+      "html": "<div class=\"ds-cta-stack\"><button class=\"ds-cta ds-cta-emerald\" type=\"button\">APPLY D MAJ</button><button class=\"ds-cta ds-cta-cyan\" type=\"button\">SAVE &amp; ACTIVATE CUSTOM TUNING</button></div>",
+      "css": ".ds-cta-stack { display: flex; flex-direction: column; gap: 10px; width: 280px; } .ds-cta { width: 100%; min-height: 46px; padding: 0 20px; border: none; color: #000000; font-family: 'SF Mono', ui-monospace, Menlo, monospace; font-size: 13px; font-weight: 700; letter-spacing: 1px; clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px); cursor: pointer; transition: filter 140ms ease, transform 120ms ease; } .ds-cta-emerald { background: #00FF9D; } .ds-cta-cyan { background: #00F0FF; } .ds-cta:hover { filter: brightness(1.08); } .ds-cta:focus-visible { outline: 2px solid #FFFFFF; outline-offset: 2px; } .ds-cta:active { transform: scale(0.98); }"
+    },
+    {
+      "name": "Sheet Preset Row",
+      "kind": "card",
+      "refersTo": "sheet-row",
+      "description": "Elevated obsidian grouped list row displaying a Dynamic Type tuning title, monospaced string notes, and emerald diamond selection indicator.",
+      "html": "<button class=\"ds-preset-row\" type=\"button\"><span class=\"ds-preset-copy\"><span class=\"ds-preset-title\">Open D</span><span class=\"ds-preset-notes\">D2  A2  D3  F#3  A3  D4</span></span><svg width=\"15\" height=\"15\" viewBox=\"0 0 16 16\" fill=\"none\" aria-hidden=\"true\"><path d=\"M8 1L15 8L8 15L1 8Z\" fill=\"#00FF9D\"/><path d=\"M5.3 8.2L7.1 10L10.9 6.2\" stroke=\"#000000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>",
+      "css": ".ds-preset-row { width: 300px; min-height: 52px; padding: 8px 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; background: #0F131D; border: 1px solid rgba(0, 240, 255, 0.18); border-radius: 10px; text-align: left; cursor: pointer; transition: border-color 140ms ease, background 140ms ease; } .ds-preset-copy { display: flex; flex-direction: column; gap: 3px; } .ds-preset-title { font-family: 'SF Pro', -apple-system, sans-serif; font-size: 17px; font-weight: 600; color: #00FF9D; } .ds-preset-notes { font-family: 'SF Mono', ui-monospace, monospace; font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; color: rgba(0, 240, 255, 0.72); } .ds-preset-row:hover { border-color: rgba(0, 240, 255, 0.45); background: #141A27; } .ds-preset-row:focus-visible { outline: 2px solid #00F0FF; outline-offset: 2px; }"
+    },
+    {
+      "name": "Custom Tuning Name Input",
+      "kind": "input",
+      "refersTo": "sheet-input",
+      "description": "Continuous-corner obsidian text input inside the Custom 6-string editor tab.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">TUNING NAME</span><input class=\"ds-input\" type=\"text\" placeholder=\"e.g. Nick Drake CGCFCE\" value=\"DADGAD Acoustic\"/></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; width: 280px; } .ds-field-label { font-family: 'SF Mono', ui-monospace, monospace; font-size: 11px; font-weight: 700; letter-spacing: 1.3px; color: rgba(0, 240, 255, 0.72); } .ds-input { min-height: 44px; padding: 0 12px; background: #0F131D; color: #FFFFFF; font-family: 'SF Pro', -apple-system, sans-serif; font-size: 17px; border: 1px solid rgba(0, 240, 255, 0.28); border-radius: 8px; outline: none; transition: border-color 140ms ease; } .ds-input::placeholder { color: rgba(255, 255, 255, 0.35); } .ds-input:hover { border-color: rgba(0, 240, 255, 0.55); } .ds-input:focus-visible { border-color: #00F0FF; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Holographic Cyber-Acoustic HUD on OLED Glass",
+    "overview": "Pluckabuck is a single-screen, portrait-only native iOS guitar tuner built to read effortlessly at arm's length in dark practice rooms, bedrooms, studios, and live stages. The primary Operate surface turns the entire iPhone OLED display into an unframed optical void (`#000000`) where glowing additive vector geometry—a calibrated vernier pitch horizon and a full-bleed wireframe guitar headstock—floats directly inside the physical screen bezel. Secondary configuration workflows (Presets, Algorithmic Scale Builder, Custom 6-string Editor, and Calibration/Display Settings) step cleanly out of the HUD into native iOS `.dark` cyber-obsidian bottom sheets (`#090B10` / `#0F131D`) with full Dynamic Type support and authentic iOS controls.\n\nEvery luminous pixel obeys physical signal truth and strict runtime hygiene. Rather than heavy Gaussian blurs, drop shadows, brown woodgrain, chrome skeuomorphism, tab bars, or canned idle animations, Pluckabuck synthesizes neon bloom with zero-blur three-pass `.plusLighter` additive stroking in SwiftUI `Canvas`, caches all static wireframes once via `.drawingGroup()`, and drives live motion from an `OSAllocatedUnfairLock`-backed telemetry buffer inside a demand-driven `TimelineView` that pauses completely to 0% GPU draw the moment acoustic energy settles.",
+    "keyCharacteristics": [
+      "Pure `#000000` OLED void primary instrument canvas paired with `#090B10` / `#0F131D` cyber-obsidian native iOS sheets.",
+      "Continuous live pitch color spectrum shifting from Hot Cyber Magenta (`#FF2A85`) through Electric Violet (`#8A5CFF`) and Electric Cyber Cyan (`#00F0FF`) to Hyper-Neon Emerald (`#00FF9D`) with a White-Hot Core (`#FFFFFF`) inside `±3 cents`.",
+      "Zero-blur, zero-shadow three-pass `.plusLighter` additive neon stroking on SwiftUI `Canvas` with user-selectable `Full` (`1.0×`) and `Subtle` (`0.52×`) aura intensity.",
+      "Proportional zero-scroll `10%` / `34%` / `56%` portrait layout anchored by a single coordinate struct (`HeadstockLayoutGeometry`) across iPhone SE, standard 6.1\", and Pro Max screens.",
+      "Demand-driven 60fps physics (damped vernier needle, 1.5-second oscilloscope trail, RMS-driven sympathetic laser strings) that automatically sleeps to 0% GPU when silent and stops audio immediately when backgrounded.",
+      "Native iOS HIG discipline: `48×48pt` octagonal tuning pegs, `≥44×44pt` touch targets on every button/row/chip, color-independent directional cues, VoiceOver rotor actions and lock announcements, and full Reduce Motion fallback."
+    ],
+    "rules": [
+      {
+        "name": "The Pitch-Means-Color Rule",
+        "body": "Dynamic HUD hue is strictly semantic, never decorative: Electric Cyber Cyan owns structural wireframes and resting states, while Hyper-Neon Emerald (`<= 3c`), Electric Violet (`12–28c`), and Hot Cyber Magenta (`> 28c` or manual `LOCK`/destructive state) communicate live pitch error and lock status alone.",
+        "section": "colors"
+      },
+      {
+        "name": "The Color-Plus-Signal Rule",
+        "body": "Never rely on magenta-versus-emerald hue alone to communicate tuning direction or lock status; every live pitch state pairs color with signed monospaced cents, an explicit uppercase directional cue (`TUNE UP` + `chevron.right.2`, `LOCKED` + `diamond.fill`, `TUNE DOWN` + `chevron.left.2`), and an active-peg directional micro-arc chevron.",
+        "section": "colors"
+      },
+      {
+        "name": "The True-Black OLED Rule",
+        "body": "The main tuner screen background stays `#000000` with zero ambient gradient wash or opaque card boxes around the headstock; dark-cool `#090B10` and `#0F131D` fills are reserved for interactive pill interiors, pegs, recovery dialogs, and native bottom sheets.",
+        "section": "colors"
+      },
+      {
+        "name": "The Zero-Jitter Telemetry Rule",
+        "body": "Every numeric readout that updates at audio cadence—Hz frequency, signed cents, octave numbers, A4 Hz calibration, Capo fret, and string summaries—must apply `.monospaced()` and `.monospacedDigit()` (`\"tnum\" 1`) so live digits never shift horizontally during tuning.",
+        "section": "typography"
+      },
+      {
+        "name": "The Dual-Domain Type Rule",
+        "body": "The zero-scroll primary HUD uses calibrated fixed-point proportions (`62pt`/`50pt` display note, `14.5pt` pegs, `11–13.5pt` telemetry) to guarantee exact vector alignment across iPhone SE through Pro Max, while every sheet and recovery dialog uses native iOS Dynamic Type styles (`.body` through `.caption2`) so user accessibility font sizes always reflow cleanly.",
+        "section": "typography"
+      },
+      {
+        "name": "The Single-Authority Geometry Rule",
+        "body": "Static wireframe canvases, dynamic 60fps laser canvases, and interactive SwiftUI peg overlays must consume the same `HeadstockLayoutGeometry` struct—never parallel magic numbers—so strings, posts, circuit leaders, halos, and touch targets align to sub-point precision across every iPhone aspect ratio.",
+        "section": "layout"
+      },
+      {
+        "name": "The Safe-Interactive, Full-Bleed-Wireframe Rule",
+        "body": "Interactive controls and tuning pegs calculate vertical bounds strictly inside `safeHeight` (above the home indicator), while decorative neck rails and lower laser strings deliberately extend past `bottomSafeInset` into the OLED screen edge.",
+        "section": "layout"
+      },
+      {
+        "name": "The Zero-Blur Additive Rule",
+        "body": "Never apply `.blur(radius:)` or `.shadow()` inside any 60fps SwiftUI `Canvas` or live tuner surface; achieve neon bloom exclusively through three-pass `.plusLighter` additive stroking on a value-copied `GraphicsContext`.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Static-vs-Dynamic Split Rule",
+        "body": "Every unchanging geometric line (scanlines, brackets, vernier ticks, headstock outline, nut bar, resting posts) belongs in a `.drawingGroup()`-cached static layer, leaving the `TimelineView` `Canvas` strictly for energy-bearing telemetry that sleeps to 0% GPU on silence.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Chamfered-Action, Continuous-Container Rule",
+        "body": "Interactive HUD controls, selection chips, and primary sheet CTAs wear 45-degree chamfered or octagonal silhouettes (`ChamferedPillShape` / `OctagonShape`), while grouped data containers inside native bottom sheets use iOS `.continuous` rounded corners (`8–10pt` / `.insetGrouped`) so sheets feel unmistakably native to iOS.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do render every glowing stroke on the OLED HUD using `NeonCanvas.strokeNeon` / `fillNeonDot` three-pass `.plusLighter` additive stroking on a value-copied `GraphicsContext`, respecting `GlowIntensity.auraMultiplier` (`1.0` Full / `0.52` Subtle).",
+      "Do keep static HUD geometry inside `.drawingGroup()`-cached layers and gate all dynamic 60fps `Canvas` updates behind `TimelineView(.animation(paused: !viewModel.isAnimating))` reading `TunerTelemetryBuffer` so idle GPU draw drops to 0%.",
+      "Do derive every headstock wireframe, laser string, circuit leader, halo, and peg coordinate from `HeadstockLayoutGeometry` so `3+3 Classic` and `6-In-Line Modern` stay locked across iPhone SE, 6.1\", and Pro Max displays.",
+      "Do enforce `48×48pt` hit targets for headstock tuning pegs and `>= 44×44pt` hit targets for every header pill, sheet row, chip, stepper, and recovery CTA.",
+      "Do pair pitch color with monospaced signed cents, explicit directional cues (`TUNE UP` / `LOCKED` / `TUNE DOWN`), active-peg directional chevrons, VoiceOver labels/announcements, and Reduce Motion calm-filament fallbacks.",
+      "Do use `.monospaced()` and `.monospacedDigit()` on all numeric telemetry and semantic Dynamic Type styles inside all native sheets and recovery dialogs.",
+      "Do stop `AVAudioEngine`, zero telemetry, pause `TimelineView`, and restore `isIdleTimerDisabled = false` immediately when `scenePhase` leaves `.active`."
+    ],
+    "donts": [
+      "Don't apply `.blur(radius:)`, `.shadow()`, or offscreen `drawLayer` transparency buffers inside any 60fps SwiftUI `Canvas`.",
+      "Don't mutate `@Published` properties at 60fps for needle motion, RMS amplitude, or string vibration; publish only discrete state transitions (`activeStringIndex`, note changes, quantized text, lock transitions, `isAnimating`).",
+      "Don't introduce brown woodgrain textures, skeuomorphic chrome/metallic pegs, bottom tab bars, ad banners, glitch-text distortion, or bright/white backgrounds onto the primary tuner screen.",
+      "Don't allow interactive pegs or header buttons to crowd into the Face ID home indicator or overlap vertically on iPhone SE (keep `6-In-Line` peg rail `>= 48pt` center spacing and `2.8pt` compact lock halo padding).",
+      "Don't communicate pitch sharp/flat or in-tune state through color alone without directional text, signed cents, and micro-arc geometry.",
+      "Don't leave `TimelineView` running idle animations when no acoustic signal or damping energy remains, and don't add decorative non-physical pulse loops."
+    ]
+  }
+}
